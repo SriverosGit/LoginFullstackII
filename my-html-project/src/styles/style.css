@@ -5,8 +5,8 @@ body {
 }
 
 header {
-    background: #3181b3ea;
-    color: #ffffff;
+    background: #3e389bea;
+    color: #e4e1e1;
     padding: 10px 0;
     text-align: center;
 }
@@ -22,7 +22,7 @@ h1 {
 }
 
 footer {
-    background: #2a82b9;
+    background: #2e0c6ea8;
     color: #ffffff9d;
     text-align: center;
     padding: 10px 0;
@@ -32,6 +32,7 @@ footer {
 }
 
 main {
+    margin-bottom: 200px;
     min-height: 80vh;
     display: flex;
     align-items: center;
@@ -51,7 +52,7 @@ main {
 }
 
 nav {
-    background: #82cbfc;
+    background: #2e0c6e;
     padding: 0;
     text-align: center;
 }
